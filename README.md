@@ -1,6 +1,6 @@
 # hvc-pledge
 
-one-page cloudflare workers template that serves a `/hvc` pledge page with the `human value contribution.` embed from `https://hvc.aquariuslab.org/embed.js`.
+cloudflare workers template serving a `/hvc` pledge page with the `human value contribution.` embed from `https://hvc.aquariuslab.org/embed.js`.
 
 ```text
 deploy flow
