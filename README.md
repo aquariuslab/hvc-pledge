@@ -30,4 +30,4 @@ npx wrangler dev
 
 ## license
 
-unlicense / public domain. maintained by colony.technology.
+unlicense / public domain. maintained by aquarius♒︎lab.
